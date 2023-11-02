@@ -1,0 +1,4 @@
+Tim Borst vertelde dat hij afstudeerde bij de HvA in 2006/2007 met een bachelor Communication and Multimedia Design. Hij begon als freelancer en had na een tijdje een eigen bedrijf opgericht met vrienden. Hierbij vertelde hij dat  ze tegen alle klussen ja zeiden en vertelde vooral dat hij aan het bluffen was. Uiteindelijk groeide het bedrijf en had het samenwerkingen met onder andere Audi, Schweppes, Praxis & meer. 
+Uiteindelijk was hij in 2019 gestopt met het bedrijf om weer als freelancer aan de slag te gaan. Hij focuste zich vooral op strategy, concept, branding en design. 
+
+Tijdens de presentatie gaf hij tips over het vakgebied en ondernemerschap. Onder andere dat het belangrijk is om goede facturen te schrijven. Het is dan ook belangrijk om goed de opdracht/project te begrijpen zodat je geen onderdelen mist of het onderschat en voorkomt dat je gratis gaat werken. Deze presentatie gaf een beeld hoe het na de studie eruit kan komen te zien.
