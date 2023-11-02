@@ -27,3 +27,4 @@ CC heeft ook de geluiden erin, zo krijg je het verhaal beter mee.
 * Test
 
 
+De laatste spreker was lichamelijk beperkt. Hier vertelde hij over de fysieke toegankelijkheid en had hij het over de dagelijkse obstakels die hij tegenkomt, bijvoorbeeld dat de gebouwen niet toegankelijk zijn en andere openbare plaatsen. 
