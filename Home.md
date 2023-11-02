@@ -6,6 +6,6 @@ Welcome to the we-love-web-notes wiki!
 ***
 
 
-🦋 Minisymposium Toegankelijkheid
-🦋 Tim Borst
-🦋 Ischa Gast
+* 🦋 Minisymposium Toegankelijkheid
+* 🦋 Tim Borst
+* 🦋 Ischa Gast
