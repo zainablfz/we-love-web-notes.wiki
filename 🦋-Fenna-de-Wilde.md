@@ -4,6 +4,10 @@ Ze vertelde dat bij het maken van een website esthetiek en animatie vaak alle aa
 
 Stack: NextJS, Typescript, CSS Emotion, Vercel, sanity, framer motion.
 
+
+***
+
+
 Daarna ging zij dieper op de toegankelijkheid in en hoe dit eruit ziet in code. Ze behandelde een aantal onderwerpen:
 
 * Focus state voor keyboard gebruikers
@@ -28,7 +32,3 @@ Wat kun je nog meer uitproberen? ->
 
 _**LEARN BY DOING**_
 
-***
-
-
-> Handige bronnen hiervoor:
