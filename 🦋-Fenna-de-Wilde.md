@@ -8,7 +8,7 @@ Stack: NextJS, Typescript, CSS Emotion, Vercel, sanity, framer motion.
 ***
 
 
-Daarna ging zij dieper op de toegankelijkheid in en hoe dit eruit ziet in code. Ze behandelde een aantal onderwerpen:
+Daarna ging zij dieper op de **toegankelijkheid** in en hoe dit eruit ziet in **code**. Ze behandelde een aantal onderwerpen:
 
 * Focus state voor keyboard gebruikers
 * ARIA attributes
@@ -22,7 +22,7 @@ Daarna ging zij dieper op de toegankelijkheid in en hoe dit eruit ziet in code. 
 * Semantische HTML
 
 
-Wat kun je nog meer uitproberen? ->
+**Wat kun je nog meer uitproberen?**:
 
 * Skip to content button
 * prefers-reduced-motion
