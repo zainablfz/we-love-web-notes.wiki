@@ -1,4 +1,4 @@
-Ik besloten om vanaf sprint 4 mijn aantekeningen van de CSS challenges in de wiki te documenteren.
+Ik heb besloten om vanaf sprint 4 mijn aantekeningen van de CSS challenges in de wiki te documenteren.
 
 
 
