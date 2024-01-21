@@ -39,10 +39,10 @@ button: focus-visible {...} --> alleen met tab focus.
 
 Dit hoort bij elkaar:
 
-<label>
-   email
-    <input>
-</label>
+* label
+* email
+* input
+* label
 
 Caret kan je ook stylen!
 
